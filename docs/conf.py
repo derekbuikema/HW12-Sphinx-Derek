@@ -7,7 +7,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'HW12 Sphinx Derek Buikema'
+project = 'HW12-Sphinx-Derek Buikema'
 copyright = '2026, Derek Buikema'
 author = 'Derek Buikema'
 release = 'S2026'

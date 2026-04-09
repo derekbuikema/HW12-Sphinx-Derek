@@ -9,7 +9,7 @@ HW12 Sphinx Derek Buikema documentation
 CHANGE THE NAME OF THE MODULE hello BELOW AFTER YOU CHANGE THE NAME OF hello.py TO MATCH YOUR PROJECT!
 Then you can change these documentation lines
 
-.. automodule:: hello
+.. automodule:: SphinxDerek
    :members:
    :undoc-members:
    :show-inheritance:
