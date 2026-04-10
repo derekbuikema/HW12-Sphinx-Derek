@@ -1,10 +1,10 @@
 """
-hello.py
+SphinxDerek.py
 ====================================
 This is an example file with correct docstring examples
 
-| Author: Seth McNeill
-| Date: 2025 September 07
+| Author: Derek Buikema
+| Date: 2026 April 09
 """
 
 class SayHello:
